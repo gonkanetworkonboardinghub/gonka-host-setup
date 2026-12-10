@@ -21,23 +21,23 @@
   ],
   "gasPriceNgonka": 1,
   "app": {
-    "latest": "1.9.0",
-    "minSupported": "1.9.0",
+    "latest": "1.9.1",
+    "minSupported": "1.9.1",
     "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/latest/download/Gonka-Network-Onboarding-Tool.exe",
-    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.0/Gonka-Network-Onboarding-Tool-Setup-1.9.0.exe",
-    "sha256": "08a376d0505e50b10fb2bf4cfe6e2b250fcd76ac579e8872fdf407a0e68c64c5",
-    "notes": "New: the Checkup & Optimizer, inside Monitor/Vote. For the whole network it shows what hosts were paid and what they missed. For a node you run, it shows what the node missed, why, and what to do about it, and it can warn you before a Proof of Compute, also on your phone. Also: a counting note now holds only a random number. The app no longer sends its version or the operating system.",
+    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-Setup-1.9.1.exe",
+    "sha256": "760a215583f6d7d42bbaf6ef4071321ab2effff35bb6e3aaa1658e9d8086a9b6",
+    "notes": "The network's Checkup & Optimizer list is easier to read: hosts in four equal size groups, each with a small drawing; a note on why the list has no names; and a button that leads to the details of your own node. Electron security patch.",
     "mac": {
-      "latest": "1.9.0",
-      "minSupported": "1.9.0",
-      "notes": "New: the Checkup & Optimizer, inside Monitor/Vote. For the whole network it shows what hosts were paid and what they missed. For a node you run, it shows what the node missed, why, and what to do about it, and it can warn you before a Proof of Compute, also on your phone. Also: a counting note now holds only a random number. The app no longer sends its version or the operating system.",
+      "latest": "1.9.1",
+      "minSupported": "1.9.1",
+      "notes": "The network's Checkup & Optimizer list is easier to read: hosts in four equal size groups, each with a small drawing; a note on why the list has no names; and a button that leads to the details of your own node. Electron security patch.",
       "arm64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.0/Gonka-Network-Onboarding-Tool-1.9.0-mac-arm64.zip",
-        "sha256": "db9467d67d849f76d0a61bb05a18bd86c0d3f77b95e78d09e980ca4be2ad42aa"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-1.9.1-mac-arm64.zip",
+        "sha256": "32d9c14882d5b9fe2390ca80a4bed86e3395ee71edc2325f5b660bd0f04b85ff"
       },
       "x64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.0/Gonka-Network-Onboarding-Tool-1.9.0-mac-x64.zip",
-        "sha256": "72dce7a7bd49d66b7bb86ab804464fb1b11c6fee6d9a691b5e9186c6e7eef684"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-1.9.1-mac-x64.zip",
+        "sha256": "6acb5b51fd2255510461835d09ed867533da600d0391ea5c4488089f5d6312a6"
       }
     }
   }
