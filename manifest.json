@@ -21,23 +21,23 @@
   ],
   "gasPriceNgonka": 1,
   "app": {
-    "latest": "1.9.1",
-    "minSupported": "1.9.1",
+    "latest": "1.9.2",
+    "minSupported": "1.9.2",
     "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/latest/download/Gonka-Network-Onboarding-Tool.exe",
-    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-Setup-1.9.1.exe",
-    "sha256": "760a215583f6d7d42bbaf6ef4071321ab2effff35bb6e3aaa1658e9d8086a9b6",
-    "notes": "The network's Checkup & Optimizer list is easier to read: hosts in four equal size groups, each with a small drawing; a note on why the list has no names; and a button that leads to the details of your own node. Electron security patch.",
+    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.2/Gonka-Network-Onboarding-Tool-Setup-1.9.2.exe",
+    "sha256": "02b9f32fd40086826000cecc269ab351c76aa820d64ac004d85779d26f129c9a",
+    "notes": "In the network's Checkup & Optimizer, press any host in the list to see an example of what a node's own Checkup & Optimizer shows, part by part, with every figure blocked, and how to connect your own node.",
     "mac": {
-      "latest": "1.9.1",
-      "minSupported": "1.9.1",
-      "notes": "The network's Checkup & Optimizer list is easier to read: hosts in four equal size groups, each with a small drawing; a note on why the list has no names; and a button that leads to the details of your own node. Electron security patch.",
+      "latest": "1.9.2",
+      "minSupported": "1.9.2",
+      "notes": "In the network's Checkup & Optimizer, press any host in the list to see an example of what a node's own Checkup & Optimizer shows, part by part, with every figure blocked, and how to connect your own node.",
       "arm64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-1.9.1-mac-arm64.zip",
-        "sha256": "32d9c14882d5b9fe2390ca80a4bed86e3395ee71edc2325f5b660bd0f04b85ff"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.2/Gonka-Network-Onboarding-Tool-1.9.2-mac-arm64.zip",
+        "sha256": "a701c3d7693fbdee985c6b23129efef23da6ad2726979826fd800bd42f137b6d"
       },
       "x64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.1/Gonka-Network-Onboarding-Tool-1.9.1-mac-x64.zip",
-        "sha256": "6acb5b51fd2255510461835d09ed867533da600d0391ea5c4488089f5d6312a6"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.9.2/Gonka-Network-Onboarding-Tool-1.9.2-mac-x64.zip",
+        "sha256": "7b7bb946a9c6b6fe062188b5d77f78d8b6ecd6403aee3704b7bbfeb96745c98f"
       }
     }
   }
