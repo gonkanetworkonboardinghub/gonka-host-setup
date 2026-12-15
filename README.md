@@ -2,8 +2,10 @@
 
 An app for Windows and macOS ([gonkanetworkonboardingtool.com](https://gonkanetworkonboardingtool.com)) that takes a GPU server to a registered Gonka node in about an hour or two. It never asks for your money or holds any.
 
+GNOT is an independent tool. It is not made by Gonka's developers and does not speak for them. Gonka's own code and guide are at [gonka.ai](https://gonka.ai).
+
 - **Gonka Host Setup** takes a GPU server from bare metal to a registered Gonka node, step by step: it checks the server, fixes what's missing, creates your wallet on your own computer, and sets up and registers the node.
-- **Gonka Host Monitor/Vote** follows any node from public network data, shows every host and what the network is voting on, and for your own node votes with it and shuts it down safely. Inside it, the **Checkup & Optimizer** shows what all hosts were paid and what they missed, and, for a node you run, what it missed, why, and what to do about it.
+- **Gonka Host Monitor/Vote/Optimize** follows any node from public network data, shows every host and what the network is voting on, and for your own node votes with it and shuts it down safely. Inside it, the **Checkup & Optimizer** shows what all hosts were paid and what they missed, and, for a node you run, what it missed, why, and what to do about it.
 
 ## Source code
 
@@ -44,9 +46,11 @@ The app installs and opens by itself in about a minute. After that it keeps itse
 1. Read [`manifest.json`](manifest.json) to find the newest version.
 2. Download that build from this repository's [Releases](../../releases/latest).
 3. Check the file's SHA-256 against the value published in the manifest.
-4. Install it.
+4. Install it. The builds carry no paid developer certificate, so once the SHA-256 matches, the script takes the operating system's "downloaded from the internet" mark off the file it just verified. Without that, macOS would refuse to open the app.
 
-On Windows the app installs for your user only, so no admin rights are needed. On a Mac it goes into Applications. Nothing else is downloaded or collected.
+On Windows the app installs for your user only, so no admin rights are needed. On a Mac it goes into Applications. Nothing else is downloaded, changed or collected.
+
+Found a security problem? [SECURITY.md](https://github.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/blob/main/SECURITY.md) in the source repository says how to report it privately.
 
 Prefer a regular download on Windows? Grab the installer from [Releases](../../releases/latest). Windows shows a "protected your PC" notice for downloaded installers it hasn't seen many times before; click **More info → Run anyway**.
 
@@ -59,3 +63,5 @@ A folder you hand to your own AI: Claude Code, Codex or a similar AI that can ru
 3. Say what you want. For example: "Read AGENTS.md. I want to set up a Gonka node."
 
 The folder's code is public in the same source repository, under [`folder`](https://github.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/tree/main/folder), and GitHub builds and signs the zip like the app's files: `gh attestation verify Gonka-Host-Skill.zip --repo gonkanetworkonboardinghub/gonka-network-onboarding-tool`. `SAFETY.md` inside the folder says what it does and does not do, and how to check each point.
+
+The folder can also be read file by file, or taken with git, on the branch [`skill`](https://github.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/tree/skill) of the source repository, one commit for each release. A copy of the folder brings itself up to date from there (`node program/gnot.js update`, and its every-day run), so the zip is downloaded once. It takes a file only when its fingerprint matches the list GNOT publishes, and it keeps the files as they were.
