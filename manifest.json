@@ -21,260 +21,260 @@
   ],
   "gasPriceNgonka": 1,
   "folder": {
-    "version": "1.13.0",
-    "asOf": "2026-12-29",
-    "notes": "Use Gonka can delete a file when you ask: it goes to your computer's Recycle Bin or Trash, so you can get it back. After every fix, the answer shows the changed file again with its own Open it button.",
+    "version": "1.13.1",
+    "asOf": "2026-12-30",
+    "notes": "Host Setup, first step: each model shows how many hosts run it. A line under the list says how many hosts there are in all and how many of them run more than one model.",
     "files": [
       {
         "path": ".gitignore",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/.gitignore",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/.gitignore",
         "sha256": "a2bb0a49b742b14f8d7f8c2cabd11f80ef5bf01fdd19a27aed7e672e1b4ffc33"
       },
       {
         "path": "AGENTS.md",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/AGENTS.md",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/AGENTS.md",
         "sha256": "b4eabf51609018d751fc6829a31fca2a1bb537bf57e86ff1f134465df3f1113f"
       },
       {
         "path": "CLAUDE.md",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/CLAUDE.md",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/CLAUDE.md",
         "sha256": "b4eabf51609018d751fc6829a31fca2a1bb537bf57e86ff1f134465df3f1113f"
       },
       {
         "path": "GONKA.md",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/GONKA.md",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/GONKA.md",
         "sha256": "2aa4f0b9dbe7f74739bcc4bd9a8f4b8029fa3c259edce865172f98fbedc56263"
       },
       {
         "path": "SAFETY.md",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/SAFETY.md",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/SAFETY.md",
         "sha256": "3acd2b9aa0e483f3da4a4bb13330c86e64fc9f558a2cbdc58061a594471f84d9"
       },
       {
         "path": "START-HERE.md",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/START-HERE.md",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/START-HERE.md",
         "sha256": "dea3a589b499f7a4b0dea1aee0ad5b63137cc4adbeca4931f4dc5ff510d15ee6"
       },
       {
         "path": "gnot",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/gnot",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/gnot",
         "sha256": "b64f36c95c930634c08519e8145caf87dc0de28285c55ab19dd136a168002c61"
       },
       {
         "path": "program/LICENSE",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/LICENSE",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/LICENSE",
         "sha256": "74c7efe7a3c3d4bde24c84ad028f08fdc92d1228d1cea55341582f7c6c73827c"
       },
       {
         "path": "program/files.json",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/files.json",
-        "sha256": "8ca35f216c1539ea55469cfd69f348596daf8154ad01d4cd8653cd07216a2074"
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/files.json",
+        "sha256": "dcc0e0e0cb2f11ab5bd9a55d148338b108ed1aafd06411cf94187b09439c8b39"
       },
       {
         "path": "program/gnot.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/gnot.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/gnot.js",
         "sha256": "990fe0e95a38838c4f7772ac5aa735e3560dc39114b293b8ae81a6e5d282ba60"
       },
       {
         "path": "program/more.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/more.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/more.js",
         "sha256": "89dc5b01c0d021d29a30f2d79b7a4582496e1c2ace0989e1eca49c8871205faa"
       },
       {
         "path": "program/notices.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/notices.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/notices.js",
         "sha256": "95120b8c92029b1e64ecabc3ae0bcac5b22adbb88d1944dd4a84fbf71e4efaaf"
       },
       {
         "path": "program/package.json",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/package.json",
-        "sha256": "15c10b33c0b682fa8542b3f44618feded16a939cb193932ed1b77e62eefc09ce"
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/package.json",
+        "sha256": "0fa3984c2406c90f040faa6c9316de742a1aa872a859d678e13293b17d84d5bc"
       },
       {
         "path": "program/page-style.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/page-style.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/page-style.js",
         "sha256": "799ee55a6ac7f2b5a8f82759f5b731e34aa83917ddb8dd3b5cc571c0e6b0401e"
       },
       {
         "path": "program/page.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/page.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/page.js",
         "sha256": "5370ba1547baf666b23d1fa73811e7bf1eef759c82a3083496929b73b13bef6f"
       },
       {
         "path": "program/renderer/checkup.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/renderer/checkup.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/renderer/checkup.js",
         "sha256": "e90cf67cc62a9c916915ccbb0ed993375329139a7f72d56f99a1d062fdf99662"
       },
       {
         "path": "program/setup.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/setup.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/setup.js",
         "sha256": "d688f6681be04f2dd12017e4601223dbf587e3d2e661e7e4254e78e31e9a3499"
       },
       {
         "path": "program/src/executor/index.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/executor/index.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/executor/index.js",
         "sha256": "36f099bf449176996aa7c3160fe54d06bae4bab51d4a4c1c840c7fcbff451303"
       },
       {
         "path": "program/src/knowledge.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/knowledge.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/knowledge.js",
         "sha256": "661ec885dfecb173fbf99378374fb4714abee09ae23fa0cdf20fae4ad977ca80"
       },
       {
         "path": "program/src/services/builtpage.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/builtpage.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/builtpage.js",
         "sha256": "a292b30acf31fc311180679aa9ef2745d3ba614a003d7509e2528069e1042e4d"
       },
       {
         "path": "program/src/services/checkup-build.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/checkup-build.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/checkup-build.js",
         "sha256": "9f664970d2ff857512c6f46c79c77e360063b13e7245c2380f6a88aac7e711f2"
       },
       {
         "path": "program/src/services/checkup.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/checkup.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/checkup.js",
         "sha256": "b52c39ee0acfb9af66ef7532304906f3250d824b2e8d5765a3f6311da217e4ef"
       },
       {
         "path": "program/src/services/configgen.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/configgen.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/configgen.js",
         "sha256": "e8fb77dd691c372d5743757e41fbb1eba63df9b1a45722bfd645e4cdb22ad2ca"
       },
       {
         "path": "program/src/services/deploy.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/deploy.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/deploy.js",
         "sha256": "50ea6475135292aed51194a330d192a7b12852bb099b37b1e08ffb7729ba92fe"
       },
       {
         "path": "program/src/services/earnings.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/earnings.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/earnings.js",
         "sha256": "4b92eb5e09d29630463a22e1191cf388f6cceb500cc4864de1caf721507252ab"
       },
       {
         "path": "program/src/services/fixes.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/fixes.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/fixes.js",
         "sha256": "0808412d6d01cb968860f4f3113d8d53c87bc0880fa29aaedad96d0522cfdafe"
       },
       {
         "path": "program/src/services/keys.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/keys.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/keys.js",
         "sha256": "c14b7dcd2a3bfe4456341ce3cf5c492aac84717439d5a7caf59f9e7657190625"
       },
       {
         "path": "program/src/services/machinelog.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/machinelog.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/machinelog.js",
         "sha256": "6f83acd79f77b0dc630b86ddefdd95a50401a7cad743427c6a689e3f46db6773"
       },
       {
         "path": "program/src/services/monitor.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/monitor.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/monitor.js",
         "sha256": "4fcfc744af27f7a68d78a2a440a439a9b908cca598c3bd90d5067230c818907f"
       },
       {
         "path": "program/src/services/mynode.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/mynode.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/mynode.js",
         "sha256": "99706efed5fe83c4e5e7efad453744c9c263b22197bd089b28871356f27212b9"
       },
       {
         "path": "program/src/services/netdata.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/netdata.js",
-        "sha256": "eb22a6d570eb128a30244bb9d67e2a15ee9c667f1f09e4690b46a4836cabbb78"
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/netdata.js",
+        "sha256": "bc4ad1ed515450b9668350797e45a43bd92f7ccdae1662683176c2b0ef43f7a5"
       },
       {
         "path": "program/src/services/others.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/others.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/others.js",
         "sha256": "ad1c2609324727134bf48f1004a5ffb1fb5ded395c2faccad2c1b36ed0364959"
       },
       {
         "path": "program/src/services/phone.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/phone.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/phone.js",
         "sha256": "73df36c28032de24272a058c207d5afa1c712685cefde97a8ce141c3a8f951e7"
       },
       {
         "path": "program/src/services/ports.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/ports.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/ports.js",
         "sha256": "1e9da58a27a14a1f507247242c05cb891c604aa0083f0f1a8217e093a49a325f"
       },
       {
         "path": "program/src/services/proof.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/proof.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/proof.js",
         "sha256": "72638d06633fe1f22618bdf31f76b1d7b9815702bd4fe8701f8267583233b0f4"
       },
       {
         "path": "program/src/services/records.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/records.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/records.js",
         "sha256": "b81868e1d0d0dc7c39edfaca0ae77bb78e3575e063531bc26cf845212d468bc8"
       },
       {
         "path": "program/src/services/rentals.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/rentals.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/rentals.js",
         "sha256": "5e92f2ac8ad185bf390649454d4453bce9e81f2246210c1763a5d4540264ccfc"
       },
       {
         "path": "program/src/services/restart.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/restart.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/restart.js",
         "sha256": "a3555c17c479ca1317e940cc56e302df9aa7a2f8f3421f94dd0901c4977e16d9"
       },
       {
         "path": "program/src/services/scan.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/scan.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/scan.js",
         "sha256": "5e659bdc5a407d869e99bdb16687e0ad51298ec605b44344afddab8cf1549763"
       },
       {
         "path": "program/src/services/tokens-past.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/tokens-past.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/tokens-past.js",
         "sha256": "353757d339eb9b2c6473b2a823810e27fa1f462d7d8451ba7426e05be7c3643f"
       },
       {
         "path": "program/src/services/toolargs.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/toolargs.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/toolargs.js",
         "sha256": "bbb81a81268fd14fcc00cfe306b03d4c3c238687dddc6615d44ee58bb6253124"
       },
       {
         "path": "program/src/services/usage.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/usage.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/usage.js",
         "sha256": "541a1d1799fe8adef419655b9762ad928643553ffc20f1a042f0ccd023fcc1a4"
       },
       {
         "path": "program/src/services/use.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/use.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/use.js",
         "sha256": "21c942a3bf29252555f8fc742963c6e3983c786f5f88834a8364ea1341359260"
       },
       {
         "path": "program/src/services/wallet.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/wallet.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/wallet.js",
         "sha256": "cf883de84bf487e630e5ebdc6f65fe2c991989e57af4b2d6082cc0f228442b3d"
       },
       {
         "path": "program/src/services/workspace.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/src/services/workspace.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/src/services/workspace.js",
         "sha256": "8028991f9f9b3036a13036a6ab2bcd6dd8a1bcb6c7fd13ade8cf3737f9ce7fbb"
       },
       {
         "path": "program/words.js",
-        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/b31582c781027e9946f4968baee0b6d12701cb7b/program/words.js",
+        "url": "https://raw.githubusercontent.com/gonkanetworkonboardinghub/gonka-network-onboarding-tool/89f24aebe657da1c012fe493bdb27213f492f774/program/words.js",
         "sha256": "aafafde5a5ca666fa16b4f88fa2c52451216adcf80eda9aba25a38d360ab6429"
       }
     ]
   },
   "app": {
-    "latest": "1.13.0",
-    "minSupported": "1.13.0",
+    "latest": "1.13.1",
+    "minSupported": "1.13.1",
     "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/latest/download/Gonka-Network-Onboarding-Tool.exe",
-    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.0/Gonka-Network-Onboarding-Tool-Setup-1.13.0.exe",
-    "sha256": "a0e54d8f988e827222faf3ba3eb748d84a707ef5be14fbe108c94b0ba12f7d42",
-    "notes": "Use Gonka can delete a file when you ask: it goes to your computer's Recycle Bin or Trash, so you can get it back. After every fix, the answer shows the changed file again with its own Open it button.",
+    "installer": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.1/Gonka-Network-Onboarding-Tool-Setup-1.13.1.exe",
+    "sha256": "7516cbebf4f0504eedec4d2ed5c2c1082c3d17f0ddd8e708d5a7a9ec935a9b4d",
+    "notes": "Host Setup, first step: each model shows how many hosts run it. A line under the list says how many hosts there are in all and how many of them run more than one model.",
     "mac": {
-      "latest": "1.13.0",
-      "minSupported": "1.13.0",
-      "notes": "Use Gonka can delete a file when you ask: it goes to your computer's Recycle Bin or Trash, so you can get it back. After every fix, the answer shows the changed file again with its own Open it button.",
+      "latest": "1.13.1",
+      "minSupported": "1.13.1",
+      "notes": "Host Setup, first step: each model shows how many hosts run it. A line under the list says how many hosts there are in all and how many of them run more than one model.",
       "arm64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.0/Gonka-Network-Onboarding-Tool-1.13.0-mac-arm64.zip",
-        "sha256": "7f4729c6c3055d3c0426625df724614e5372cf2898cbe6961068d8b7d0073281"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.1/Gonka-Network-Onboarding-Tool-1.13.1-mac-arm64.zip",
+        "sha256": "89004381ba9bcad8c6c95ff2ba0548a04a956ed35afc4bac333a891da3d2579e"
       },
       "x64": {
-        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.0/Gonka-Network-Onboarding-Tool-1.13.0-mac-x64.zip",
-        "sha256": "901050e499841d91a97477de32716d9099bc71d3c873d7b5eec4a3e9a6571e5a"
+        "url": "https://github.com/gonkanetworkonboardinghub/gonka-host-setup/releases/download/v1.13.1/Gonka-Network-Onboarding-Tool-1.13.1-mac-x64.zip",
+        "sha256": "e5127e3cf33fc27575858dd83d6446d3a0f73ab4753a623f0b0007fdf0ebe651"
       }
     }
   }
